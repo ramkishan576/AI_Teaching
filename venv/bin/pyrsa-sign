@@ -1,0 +1,6 @@
+#!/home/asp-lp-03/Documents/Finrera_AI/Whatsapp_Customer_Support_Chatbot/venv/bin/python
+import sys
+from rsa.cli import sign
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(sign())
